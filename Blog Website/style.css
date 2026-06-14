@@ -26,11 +26,10 @@ img {
     /* justify-content: space-around; */
     gap: 20px;
     align-items: center;
-    flex-wrap: wrap;
+    /* flex-wrap: wrap; */
     width: 1200px;
     height: auto;
     margin: 0 auto;
-    border: red solid 8px;
 }
 
 .card {
@@ -47,7 +46,7 @@ img {
     justify-content: space-between;
 }
 
-.first-row, .second-row {
+.first-row, .second-row, .third-row {
     display: flex;
     justify-content: center;
     gap: 20px;
